@@ -1,0 +1,185 @@
+{
+  "versions": [
+    {
+      "version": "1.0.12",
+      "description": "Modül Eklemeleri",
+      "content_type": "json",
+      "release_date": "2022-03-27 22:00:00",
+      "content": [
+        {
+          "title:": "Genel Güncellemeler.",
+          "items": [
+            "Hızlı yanıt modülü eklendi."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.11",
+      "description": "Modül Eklemeleri",
+      "content_type": "json",
+      "release_date": "2022-03-27 22:00:00",
+      "content": [
+        {
+          "title:": "Genel Güncellemeler.",
+          "items": [
+            "Hızlı yanıt modülü eklendi."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.10",
+      "description": "Hata Düzeltmeleri",
+      "content_type": "json",
+      "release_date": "2022-03-23 22:00:00",
+      "content": [
+        {
+          "title:": "Ticket modülü için hata düzeltmeleri yapıldı.",
+          "items": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.9",
+      "description": "Hata Düzeltmeleri",
+      "content_type": "json",
+      "release_date": "2022-03-23 10:00:00",
+      "content": [
+        {
+          "title:": "Ticket modülü için hata düzeltmeleri yapıldı.",
+          "items": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.8",
+      "description": "Hata Düzeltmeleri",
+      "content_type": "json",
+      "release_date": "2022-03-21 22:58:00",
+      "content": [
+        {
+          "title:": "Ticket modülü için hata düzeltmeleri yapıldı.",
+          "items": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "description": "Hata Düzeltmeleri",
+      "content_type": "json",
+      "release_date": "2022-03-21 22:00:00",
+      "content": [
+        {
+          "title:": "Ticket modülü için hata düzeltmeleri yapıldı.",
+          "items": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "description": "Ticket modülü için güncellemeler",
+      "content_type": "json",
+      "release_date": "2022-03-21 19:00:00",
+      "content": [
+        {
+          "title:": "Ticket geliştirmeleri.",
+          "items": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "description": "Hata düzenlemeleri.",
+      "content_type": "json",
+      "release_date": "2022-03-16 19:00:00",
+      "content": [
+        {
+          "title:": "Şifre Güncelleme",
+          "items": ["Şifre güncelleme alanı düzeltildi."],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "description": "Ticket modülü eklendi.",
+      "content_type": "json",
+      "release_date": "2022-03-14 19:00:00",
+      "content": [
+        {
+          "title:": "Arayüz",
+          "items": ["Ticket modülü eklendi."],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "description": "Tasarım hataları ve işlevsel hatalar giderildi.",
+      "content_type": "json",
+      "release_date": "2022-02-14 19:00:00",
+      "content": [
+        {
+          "title:": "Arayüz",
+          "items": [
+            "Tablo selectbox iconu hizalandı.",
+            "Breadcrumb açılış animasyonu güncellendi."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "description": "Tasarım hataları ve işlevsel hatalar giderildi.",
+      "content_type": "json",
+      "release_date": "2022-02-14 19:00:00",
+      "content": [
+        {
+          "title:": "Arayüz",
+          "items": [
+            "Uyarı mesajları için güncellemeler yapıldı.",
+            "Breadcrumb başlık üzerine gelince gösterilir hale getirildi.",
+            "Yeni version sonrası açılan modal tasarımı güncellendi ve hata düzeltmeleri yapıldı."
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "description": "Tasarım hataları ve işlevsel hatalar giderildi.",
+      "content_type": "json",
+      "release_date": "2022-02-14 00:00:00",
+      "content": [
+        {
+          "title:": "Arayüz",
+          "items": [
+            "Arayüz tasarım hatalarıyla ilgili bazı güncellemeler yapıldı.",
+            "Role ekle, sil, düzenle hataları giderildi.",
+            "Role’e yetki atama eklendi.",
+            "Kullanıcıya yetki ve rol atama eklendi.",
+            "Confirm alanları için ayrı bir component oluşturuldu ve onay gerektiren alanlara eklendi.",
+            "İstek gönderilen işlemleri tetikleyen butonlara loading ve disable özellikleri eklendi. (Giriş yap, Kaydet vb.)",
+            "Two Factor için Pin componenti eklendi.",
+            "Two Factor etkinleştirme ayarlara eklendi. ",
+            "Log componenti oluşturuldu ve User, Role ve Title modülleri için eklendi. ",
+            "Giriş sonrası menü listelenmiyor hatası giderildi.",
+            "Uid’ye geçildikten sonra giriş yapılırken bazı durumlarda yönlendirme gerçekleşmiyor hatası giderildi.",
+            "Breadcrumb çalışır hale getirildi.",
+            "Medya Kütüphanesinde silinen dosyalarla ilgili hata düzeltildi ve silme işlemi için onay gereksinimi eklendi."
+          ],
+          "images": []
+        }
+      ]
+    }
+  ]
+}

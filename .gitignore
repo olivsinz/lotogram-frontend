@@ -1,0 +1,12 @@
+/nbproject/
+/.idea/*
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+/node_modules
+.env
+dist/development/*
+dist/production/*
+dist/staging/*

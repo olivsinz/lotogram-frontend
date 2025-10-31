@@ -1,0 +1,21 @@
+:root {
+  --indigo-50: #f3ebff;
+  --indigo-100: #e5ccff;
+  --indigo-200: #d5a8ff;
+  --indigo-300: #b083f0;
+  --indigo-400: #9465e3;
+  --indigo-500: #7e3af2;
+  --indigo-600: #7031d4;
+  --indigo-700: #5e2eb8;
+  --indigo-800: #4c277a;
+  --indigo-900: #3e2257;
+  --indigo-950: #281639;
+
+  --el-color-primary: #7e3af2 !important;
+  --el-color-primary-light-3: #9465e3 !important;
+  --el-color-primary-light-5: #b083f0 !important;
+  --el-color-primary-light-7: #d5a8ff !important;
+  --el-color-primary-light-8: #e5ccff !important;
+  --el-color-primary-light-9: #f3ebff !important;
+  --el-color-primary-dark-2: #7e3af2 !important;
+}
